@@ -1,0 +1,41 @@
+{
+  "name": "@brajesh31-dev/focal-drift-controls",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Original optical-focus single-file native UI controls",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/focal-drift-controls.git"
+  },
+  "exports": {
+    "./focal-refraction-switch": "./controls/focal-refraction-switch.js",
+    "./focal-focus-check": "./controls/focal-focus-check.js",
+    "./focal-diopter-range": "./controls/focal-diopter-range.js"
+  },
+  "files": [
+    "controls",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "docs",
+    "index.html",
+    "demo.html",
+    "gallery.css",
+    "gallery.js",
+    "catalog.js",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "LLM.txt"
+  ],
+  "scripts": {
+    "check": "node tests/check.mjs",
+    "test": "node tests/browser.mjs",
+    "pack:local": "node scripts/pack-local.mjs",
+    "verify:install": "node scripts/verify-install.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
+}
