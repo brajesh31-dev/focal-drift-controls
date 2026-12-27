@@ -8,13 +8,16 @@
 
 ## Controls
 
-Current target: 36 original controls. The gallery currently contains 3 implemented specimens.
+Current target: 36 original controls. The gallery currently contains 6 implemented specimens.
 
 | Specimen | Actual behavior | Individual package |
 |---|---|---|
 | Refraction Switch | Native on/off, in-control camera focus and physical thumb moves both ways. | `@brajesh31-dev/focal-refraction-switch` |
 | Focus Check | Real native checked state, drawn etched mark and reversible glass focus. | `@brajesh31-dev/focal-focus-check` |
 | Diopter Range | Real native 0–100, moving glass lens and accurate index. | `@brajesh31-dev/focal-diopter-range` |
+| Safe Remove | Local sample removal through deliberate hold or explicit two-step confirmation and Undo. | `@brajesh31-dev/focal-safe-remove` |
+| Ticket Select | A bounded ticket quantity and cost with explicit local selection and reversible confirmation; no payment. | `@brajesh31-dev/focal-ticket-select` |
+| Lens Progress | Externally set real native progress with an illuminated glass guide and explicit demo controls. | `@brajesh31-dev/focal-lens-progress` |
 
 ## Use as one module
 
