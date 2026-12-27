@@ -65,6 +65,15 @@ The actual selected tab moves the optical light strip to the corresponding windo
 ## 21 Date Index
 The date index wheel rotates by the real signed civil-day change, bounded for long jumps. The clear center shows the actual day; reverse changes rotate the other direction.
 
+## 22 Hourglass Timer
+A real residual progress arc and visible countdown follow elapsed monotonic time; pause freezes actual value, reset flips the original glass instrument and restarts its true residual state.
+
+## 23 Copy Press
+Original optical stamp compresses on actual successful Clipboard API completion only; an unavailable operation selects the text and displays MANUAL instead of faking a stamp.
+
+## 24 File Intake
+The original intake tray compresses when valid files are accepted and a real count tag appears; invalid size/count leaves the actual previous list unchanged.
+
 ## Quality gates
 - No art outside the stage during motion. No layout shift caused by focus zoom.
 - Actual browser state and form submission must agree; keyboard paths get the same semantics.
