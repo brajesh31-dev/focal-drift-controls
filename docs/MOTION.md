@@ -83,6 +83,15 @@ A local light specimen drops into its actual occupied rack position; removing a 
 ## 27 Density Gauge
 The original upper and lower optical jaw are independent layers. The lower jaw travels to the actual row height and rebounds briefly as density changes; actual records compress and expand.
 
+## 28 Color Filter
+The independent original filter ring concentrates at the point of actual color adjustment while the live filter and swatch share the same calculated color. The displayed contrast is mathematically derived.
+
+## 29 Row Indicator
+Only actual changed selection cells illuminate and receive a localized optical lift; native indeterminate state follows the selected count, unchecking reverses the real cells.
+
+## 30 Proof Compare
+The actual two image layers are clipped by the native slider. A physical dividing lens handle magnifies during direct adjustment, and the swap action changes which real image transform occupies each side.
+
 ## Quality gates
 - No art outside the stage during motion. No layout shift caused by focus zoom.
 - Actual browser state and form submission must agree; keyboard paths get the same semantics.
