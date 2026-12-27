@@ -23,5 +23,8 @@ export const ITEMS=[
  {"slug":"focal-date-index","title":"Date Index","category":"Fields","description":"Actual bounded civil date selection, native date field, leap-day safe previous and next day.","art":"date-wheel.webp","tag":"focal-date-index"},
  {"slug":"focal-hourglass-timer","title":"Hourglass Timer","category":"Progress","description":"Actual monotonic countdown with configurable duration, pause, reset and completion.","art":"optical-hourglass.webp","tag":"focal-hourglass-timer"},
  {"slug":"focal-copy-press","title":"Copy Press","category":"Actions","description":"Explicit actual clipboard copy with truthful success stamp or manual text-selection fallback.","art":"copy-press.webp","tag":"focal-copy-press"},
- {"slug":"focal-file-intake","title":"File Intake","category":"Fields","description":"Native local file input or drop, capped metadata validation, remove and clear; no file upload.","art":"intake-tray.webp","tag":"focal-file-intake"}
+ {"slug":"focal-file-intake","title":"File Intake","category":"Fields","description":"Native local file input or drop, capped metadata validation, remove and clear; no file upload.","art":"intake-tray.webp","tag":"focal-file-intake"},
+ {"slug":"focal-slide-sort","title":"Slide Sort","category":"Navigation","description":"Actual stable local sorting of four optical specimens, preserving tied record order.","art":"sort-slide.webp","tag":"focal-slide-sort"},
+ {"slug":"focal-capacity-rack","title":"Capacity Rack","category":"Switches","description":"Six native checkbox choices occupy four actual optical rack slots; capacity respected.","art":"capacity-rack.webp","tag":"focal-capacity-rack"},
+ {"slug":"focal-density-gauge","title":"Density Gauge","category":"Ranges","description":"Three native density options alter real CSS row heights; independent physical caliper jaw moves.","art":["density-upper.webp","density-jaw.webp"],"tag":"focal-density-gauge"}
 ];
