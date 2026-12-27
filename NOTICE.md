@@ -1,0 +1,3 @@
+# Artwork and behavior notice
+
+Focal Drift Controls is independently designed and implemented. Original optically ground circular lens, square focus gate and calibrated diopter lens WebPs were independently created for this library. No third-party UI source, logos, visual assets, music or recordings are bundled. Optional local contact noises are short synthesized nonmusical noise. Code licensed under MIT; copyright Brajesh Kumar.
