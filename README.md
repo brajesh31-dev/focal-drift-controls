@@ -8,7 +8,7 @@
 
 ## Controls
 
-Current target: 36 original controls. The gallery currently contains 9 implemented specimens.
+Current target: 36 original controls. The gallery currently contains 12 implemented specimens.
 
 | Specimen | Actual behavior | Individual package |
 |---|---|---|
@@ -21,6 +21,9 @@ Current target: 36 original controls. The gallery currently contains 9 implement
 | Reveal Field | Real native masked field with optional visibility; the optical shutter opens and retracts without changing the value. | `@brajesh31-dev/focal-reveal-field` |
 | Focus State | Seven caller-supplied local statuses with independent depth, optical ring and color states; no agent execution. | `@brajesh31-dev/focal-focus-state` |
 | Message Reveal | Reveal and hide caller-provided local text through a real prism projection, with actual reversible disclosure. | `@brajesh31-dev/focal-message-reveal` |
+| Hold Pulse | Manual hold/release or explicit start/end, real monotonic elapsed time; no microphone or recording. | `@brajesh31-dev/focal-hold-pulse` |
+| Signal Send | Actual local draft submission, capped local message history and exact Undo; no external send. | `@brajesh31-dev/focal-signal-send` |
+| Focus Ring | Real bounded 270° rotary dial, drag angle and native keyboard range, focus state in actual form data. | `@brajesh31-dev/focal-focus-ring` |
 
 ## Use as one module
 
