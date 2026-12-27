@@ -33,7 +33,10 @@
     "./focal-date-index": "./controls/focal-date-index.js",
     "./focal-hourglass-timer": "./controls/focal-hourglass-timer.js",
     "./focal-copy-press": "./controls/focal-copy-press.js",
-    "./focal-file-intake": "./controls/focal-file-intake.js"
+    "./focal-file-intake": "./controls/focal-file-intake.js",
+    "./focal-slide-sort": "./controls/focal-slide-sort.js",
+    "./focal-capacity-rack": "./controls/focal-capacity-rack.js",
+    "./focal-density-gauge": "./controls/focal-density-gauge.js"
   },
   "files": [
     "controls",
