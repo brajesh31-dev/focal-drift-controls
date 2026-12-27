@@ -7,6 +7,9 @@ Download the one-file JavaScript module from the live demo to use it offline. Af
 | Refraction Switch | `npm i @brajesh31-dev/focal-refraction-switch` |
 | Focus Check | `npm i @brajesh31-dev/focal-focus-check` |
 | Diopter Range | `npm i @brajesh31-dev/focal-diopter-range` |
+| Safe Remove | `npm i @brajesh31-dev/focal-safe-remove` |
+| Ticket Select | `npm i @brajesh31-dev/focal-ticket-select` |
+| Lens Progress | `npm i @brajesh31-dev/focal-lens-progress` |
 | Whole library | `npm i @brajesh31-dev/focal-drift-controls` |
 
 Configure `@brajesh31-dev:registry=https://npm.pkg.github.com` and authenticate using your own permitted GitHub package access. These commands are prepared before release; package availability is verified by the release workflow. No npmjs.com staging is performed.
