@@ -8,7 +8,7 @@
 
 ## Controls
 
-Current target: 36 original controls. The gallery currently contains 15 implemented specimens.
+Current target: 36 original controls. The gallery currently contains 18 implemented specimens.
 
 | Specimen | Actual behavior | Individual package |
 |---|---|---|
@@ -27,6 +27,9 @@ Current target: 36 original controls. The gallery currently contains 15 implemen
 | Segment Prism | Three native radio choices under a translating original glass optical selector. | `@brajesh31-dev/focal-segment-prism` |
 | Dual Focus Range | Two constrained native range inputs plus direct marker dragging and real five-unit minimum gap. | `@brajesh31-dev/focal-dual-focus-range` |
 | Counter Stepper | Bounded native quantity 1–60 in a real mechanical optical drum window. | `@brajesh31-dev/focal-counter-stepper` |
+| Star Lens Rating | Five native rating choices with cumulative cut-glass star illumination and actual Clear. | `@brajesh31-dev/focal-star-rating` |
+| Optical Select | Three genuine local coating choices with an accessible listbox and reversible hinged glass flap. | `@brajesh31-dev/focal-optical-select` |
+| Lens Search | Actual local substring filtering of caller-provided records, safe highlights, matching counts and clear. | `@brajesh31-dev/focal-lens-search` |
 
 ## Use as one module
 
