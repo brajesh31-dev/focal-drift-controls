@@ -18,7 +18,10 @@
     "./focal-lens-progress": "./controls/focal-lens-progress.js",
     "./focal-reveal-field": "./controls/focal-reveal-field.js",
     "./focal-focus-state": "./controls/focal-focus-state.js",
-    "./focal-message-reveal": "./controls/focal-message-reveal.js"
+    "./focal-message-reveal": "./controls/focal-message-reveal.js",
+    "./focal-hold-pulse": "./controls/focal-hold-pulse.js",
+    "./focal-signal-send": "./controls/focal-signal-send.js",
+    "./focal-focus-ring": "./controls/focal-focus-ring.js"
   },
   "files": [
     "controls",
