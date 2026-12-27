@@ -28,6 +28,9 @@ Download the one-file JavaScript module from the live demo to use it offline. Af
 | Hourglass Timer | `npm i @brajesh31-dev/focal-hourglass-timer` |
 | Copy Press | `npm i @brajesh31-dev/focal-copy-press` |
 | File Intake | `npm i @brajesh31-dev/focal-file-intake` |
+| Slide Sort | `npm i @brajesh31-dev/focal-slide-sort` |
+| Capacity Rack | `npm i @brajesh31-dev/focal-capacity-rack` |
+| Density Gauge | `npm i @brajesh31-dev/focal-density-gauge` |
 | Whole library | `npm i @brajesh31-dev/focal-drift-controls` |
 
 Configure `@brajesh31-dev:registry=https://npm.pkg.github.com` and authenticate using your own permitted GitHub package access. These commands are prepared before release; package availability is verified by the release workflow. No npmjs.com staging is performed.
