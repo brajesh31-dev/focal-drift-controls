@@ -37,6 +37,9 @@ Download the one-file JavaScript module from the live demo to use it offline. Af
 | Email Validator | `npm i @brajesh31-dev/focal-email-validator` |
 | Query Prism | `npm i @brajesh31-dev/focal-query-prism` |
 | Command Board | `npm i @brajesh31-dev/focal-command-board` |
+| Local Chord | `npm i @brajesh31-dev/focal-local-chord` |
+| Data Export | `npm i @brajesh31-dev/focal-data-export` |
+| Final Proof | `npm i @brajesh31-dev/focal-final-proof` |
 | Whole library | `npm i @brajesh31-dev/focal-drift-controls` |
 
 Configure `@brajesh31-dev:registry=https://npm.pkg.github.com` and authenticate using your own permitted GitHub package access. These commands are prepared before release; package availability is verified by the release workflow. No npmjs.com staging is performed.
