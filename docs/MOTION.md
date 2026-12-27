@@ -92,6 +92,15 @@ Only actual changed selection cells illuminate and receive a localized optical l
 ## 30 Proof Compare
 The actual two image layers are clipped by the native slider. A physical dividing lens handle magnifies during direct adjustment, and the swap action changes which real image transform occupies each side.
 
+## 31 Email Validator
+The two-lens alignment and center signal change only when the true native validity changes. Valid shows a connected beam; invalid highlights the actual format problem and empty is neutral.
+
+## 32 Query Prism
+The real encoded query passes the original glass prism; the prism rotates into focus each time parameters change and settles back without any network action.
+
+## 33 Command Board
+The physical optical switchboard focuses at the selected command, actual text transforms, and Undo restores the previous exact value. All buttons are native and keyboard accessible.
+
 ## Quality gates
 - No art outside the stage during motion. No layout shift caused by focus zoom.
 - Actual browser state and form submission must agree; keyboard paths get the same semantics.
