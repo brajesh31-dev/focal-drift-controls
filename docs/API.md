@@ -13,5 +13,8 @@ All controls are ES modules with no runtime imports. The named class and custom 
 | `focal-reveal-field` | `value` text, `visible`, `visualPhase`, soundEnabled | input, change |
 | `focal-focus-state` | `value` ready/listening/thinking/working/asking/done/stuck, soundEnabled | change |
 | `focal-message-reveal` | `value` boolean, `message`, `visualPhase`, soundEnabled | change |
+| `focal-hold-pulse` | `value` {active,elapsedMs}, soundEnabled | change |
+| `focal-signal-send` | `value` message array, `draft`, soundEnabled | change, signal |
+| `focal-focus-ring` | `value` 0–100, `visualAngle`, `opticalDepth`, soundEnabled | input, change |
 
 Each uses a named form value and responds to form reset. Set soundEnabled only after clear user intention. A component emits no external network calls.
