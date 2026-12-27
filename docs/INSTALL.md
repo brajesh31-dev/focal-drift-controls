@@ -31,6 +31,9 @@ Download the one-file JavaScript module from the live demo to use it offline. Af
 | Slide Sort | `npm i @brajesh31-dev/focal-slide-sort` |
 | Capacity Rack | `npm i @brajesh31-dev/focal-capacity-rack` |
 | Density Gauge | `npm i @brajesh31-dev/focal-density-gauge` |
+| Color Filter | `npm i @brajesh31-dev/focal-color-filter` |
+| Row Indicator | `npm i @brajesh31-dev/focal-row-indicator` |
+| Proof Compare | `npm i @brajesh31-dev/focal-proof-compare` |
 | Whole library | `npm i @brajesh31-dev/focal-drift-controls` |
 
 Configure `@brajesh31-dev:registry=https://npm.pkg.github.com` and authenticate using your own permitted GitHub package access. These commands are prepared before release; package availability is verified by the release workflow. No npmjs.com staging is performed.
