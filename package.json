@@ -36,7 +36,10 @@
     "./focal-file-intake": "./controls/focal-file-intake.js",
     "./focal-slide-sort": "./controls/focal-slide-sort.js",
     "./focal-capacity-rack": "./controls/focal-capacity-rack.js",
-    "./focal-density-gauge": "./controls/focal-density-gauge.js"
+    "./focal-density-gauge": "./controls/focal-density-gauge.js",
+    "./focal-color-filter": "./controls/focal-color-filter.js",
+    "./focal-row-indicator": "./controls/focal-row-indicator.js",
+    "./focal-proof-compare": "./controls/focal-proof-compare.js"
   },
   "files": [
     "controls",
