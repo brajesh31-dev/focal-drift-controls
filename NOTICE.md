@@ -19,3 +19,5 @@ Additional original optical assets: optical-hourglass.webp, copy-press.webp, int
 Additional original optical assets: sort-slide.webp, capacity-rack.webp, density-upper.webp, density-jaw.webp.
 
 Additional original optical assets: color-filter.webp, row-indicator.webp, prism-proof.webp.
+
+Additional original optical assets: email-validator.webp, query-spectrometer.webp, command-switchboard.webp.
