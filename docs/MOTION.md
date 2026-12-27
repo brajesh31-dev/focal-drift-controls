@@ -101,6 +101,15 @@ The real encoded query passes the original glass prism; the prism rotates into f
 ## 33 Command Board
 The physical optical switchboard focuses at the selected command, actual text transforms, and Undo restores the previous exact value. All buttons are native and keyboard accessible.
 
+## 34 Local Chord
+The original mechanical optical key mount focuses while explicitly recording; valid modified chord gives a real double-key compression effect and actual form value. Escape and focus loss safely stop recording.
+
+## 35 Data Export
+A glass data slide appears and ejects only on explicit local download of the shown content. Format change clears the prior downloaded indication; no external upload.
+
+## 36 Final Proof
+Original optical seal closes into actual confirmation after review with contact compression and a real approved mark. Editing invalidates prior review; undo releases the seal and restores editable state.
+
 ## Quality gates
 - No art outside the stage during motion. No layout shift caused by focus zoom.
 - Actual browser state and form submission must agree; keyboard paths get the same semantics.
