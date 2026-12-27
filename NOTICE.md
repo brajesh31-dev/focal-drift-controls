@@ -21,3 +21,5 @@ Additional original optical assets: sort-slide.webp, capacity-rack.webp, density
 Additional original optical assets: color-filter.webp, row-indicator.webp, prism-proof.webp.
 
 Additional original optical assets: email-validator.webp, query-spectrometer.webp, command-switchboard.webp.
+
+Additional original optical assets: chord-keys.webp, export-ejector.webp, final-proof-seal.webp.
