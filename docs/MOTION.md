@@ -11,6 +11,15 @@ An independent squared optical gate has a transparent etched check path. The nat
 ## 03 Diopter Range
 One real native range routes keyboard and pointer changes. The lens index and rail fill use a continuous normalized position that travels to the exact value; local lens magnification and live enlarged number are tied to active movement, not the entire page. Return to either endpoint reverses the same rail path and refocuses. Reduced motion follows the current numeric value immediately.
 
+## 04 Safe Remove
+The original iris rotates and comes into local focus while the actual hold timer fills its calibrated ring; abort releases the iris without removing the sample; completion closes it and Undo opens it.
+
+## 05 Ticket Select
+The actual local selection ejects a printed pass from an original optical cassette while the camera briefly pushes forward. Undo feeds it back; quantity changes alter the visible pass and cost.
+
+## 06 Lens Progress
+Light fills the original calibrated glass guide in proportion to actual progress. The traveling caustic tracks the leading edge in both directions and local depth settles after each explicit update.
+
 ## Quality gates
 - No art outside the stage during motion. No layout shift caused by focus zoom.
 - Actual browser state and form submission must agree; keyboard paths get the same semantics.
