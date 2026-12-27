@@ -29,6 +29,15 @@ The original objective turns and shifts focus depth to each supplied state; dist
 ## 09 Message Reveal
 The wedge prism moves into focus and progressively lays down the actual message projection. Reverse closes along the same optical path; accessible expanded state follows the real disclosure immediately.
 
+## 10 Hold Pulse
+The physical glass pad compresses inside the close-up focus stage as concentric local contact waves expand during the actual held state. Release or cancellation stops the real timer and reverses compression.
+
+## 11 Signal Send
+The original directional optical emitter compresses and discharges a small local packet toward the receiver; the receiver's count reflects actual submitted messages. Undo reverses the packet path and restores the exact draft.
+
+## 12 Focus Ring
+The original knurled glass ring rotates along a bounded 270-degree arc; its physical index follows the real input and localized optical magnification during pointer or keyboard adjustment. Reversals preserve the current rendered angle.
+
 ## Quality gates
 - No art outside the stage during motion. No layout shift caused by focus zoom.
 - Actual browser state and form submission must agree; keyboard paths get the same semantics.
