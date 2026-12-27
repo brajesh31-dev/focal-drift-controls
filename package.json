@@ -21,7 +21,10 @@
     "./focal-message-reveal": "./controls/focal-message-reveal.js",
     "./focal-hold-pulse": "./controls/focal-hold-pulse.js",
     "./focal-signal-send": "./controls/focal-signal-send.js",
-    "./focal-focus-ring": "./controls/focal-focus-ring.js"
+    "./focal-focus-ring": "./controls/focal-focus-ring.js",
+    "./focal-segment-prism": "./controls/focal-segment-prism.js",
+    "./focal-dual-focus-range": "./controls/focal-dual-focus-range.js",
+    "./focal-counter-stepper": "./controls/focal-counter-stepper.js"
   },
   "files": [
     "controls",
