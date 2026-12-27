@@ -8,7 +8,7 @@
 
 ## Controls
 
-Current target: 36 original controls. The gallery currently contains 18 implemented specimens.
+Current target: 36 original controls. The gallery currently contains 21 implemented specimens.
 
 | Specimen | Actual behavior | Individual package |
 |---|---|---|
@@ -30,6 +30,9 @@ Current target: 36 original controls. The gallery currently contains 18 implemen
 | Star Lens Rating | Five native rating choices with cumulative cut-glass star illumination and actual Clear. | `@brajesh31-dev/focal-star-rating` |
 | Optical Select | Three genuine local coating choices with an accessible listbox and reversible hinged glass flap. | `@brajesh31-dev/focal-optical-select` |
 | Lens Search | Actual local substring filtering of caller-provided records, safe highlights, matching counts and clear. | `@brajesh31-dev/focal-lens-search` |
+| Lid Accordion | Genuine exclusive material disclosure with independent original lid and base artwork. | `@brajesh31-dev/focal-lid-accordion` |
+| Carrier Tabs | Native keyboard-accessible three-tab content selector with a moving optical carrier light. | `@brajesh31-dev/focal-carrier-tabs` |
+| Date Index | Actual bounded civil date selection, native date field, leap-day safe previous and next day. | `@brajesh31-dev/focal-date-index` |
 
 ## Use as one module
 
