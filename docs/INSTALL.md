@@ -25,6 +25,9 @@ Download the one-file JavaScript module from the live demo to use it offline. Af
 | Lid Accordion | `npm i @brajesh31-dev/focal-lid-accordion` |
 | Carrier Tabs | `npm i @brajesh31-dev/focal-carrier-tabs` |
 | Date Index | `npm i @brajesh31-dev/focal-date-index` |
+| Hourglass Timer | `npm i @brajesh31-dev/focal-hourglass-timer` |
+| Copy Press | `npm i @brajesh31-dev/focal-copy-press` |
+| File Intake | `npm i @brajesh31-dev/focal-file-intake` |
 | Whole library | `npm i @brajesh31-dev/focal-drift-controls` |
 
 Configure `@brajesh31-dev:registry=https://npm.pkg.github.com` and authenticate using your own permitted GitHub package access. These commands are prepared before release; package availability is verified by the release workflow. No npmjs.com staging is performed.
