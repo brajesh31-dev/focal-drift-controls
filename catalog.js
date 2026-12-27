@@ -14,5 +14,8 @@ export const ITEMS=[
  {"slug":"focal-focus-ring","title":"Focus Ring","category":"Ranges","description":"Real bounded 270° rotary dial, drag angle and native keyboard range, focus state in actual form data.","art":"focus-ring.webp","tag":"focal-focus-ring"},
  {"slug":"focal-segment-prism","title":"Segment Prism","category":"Switches","description":"Three native radio choices under a translating original glass optical selector.","art":"segment-prism.webp","tag":"focal-segment-prism"},
  {"slug":"focal-dual-focus-range","title":"Dual Focus Range","category":"Ranges","description":"Two constrained native range inputs plus direct marker dragging and real five-unit minimum gap.","art":["range-cyan.webp","range-amber.webp"],"tag":"focal-dual-focus-range"},
- {"slug":"focal-counter-stepper","title":"Counter Stepper","category":"Fields","description":"Bounded native quantity 1–60 in a real mechanical optical drum window.","art":"counter-drum.webp","tag":"focal-counter-stepper"}
+ {"slug":"focal-counter-stepper","title":"Counter Stepper","category":"Fields","description":"Bounded native quantity 1–60 in a real mechanical optical drum window.","art":"counter-drum.webp","tag":"focal-counter-stepper"},
+ {"slug":"focal-star-rating","title":"Star Lens Rating","category":"Switches","description":"Five native rating choices with cumulative cut-glass star illumination and actual Clear.","art":"rating-star.webp","tag":"focal-star-rating"},
+ {"slug":"focal-optical-select","title":"Optical Select","category":"Fields","description":"Three genuine local coating choices with an accessible listbox and reversible hinged glass flap.","art":"select-hinge.webp","tag":"focal-optical-select"},
+ {"slug":"focal-lens-search","title":"Lens Search","category":"Fields","description":"Actual local substring filtering of caller-provided records, safe highlights, matching counts and clear.","art":"search-loupe.webp","tag":"focal-lens-search"}
 ];
