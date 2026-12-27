@@ -15,7 +15,10 @@
     "./focal-diopter-range": "./controls/focal-diopter-range.js",
     "./focal-safe-remove": "./controls/focal-safe-remove.js",
     "./focal-ticket-select": "./controls/focal-ticket-select.js",
-    "./focal-lens-progress": "./controls/focal-lens-progress.js"
+    "./focal-lens-progress": "./controls/focal-lens-progress.js",
+    "./focal-reveal-field": "./controls/focal-reveal-field.js",
+    "./focal-focus-state": "./controls/focal-focus-state.js",
+    "./focal-message-reveal": "./controls/focal-message-reveal.js"
   },
   "files": [
     "controls",
