@@ -19,5 +19,8 @@ All controls are ES modules with no runtime imports. The named class and custom 
 | `focal-segment-prism` | `value` near/mid/far, `visualPosition`, soundEnabled | change |
 | `focal-dual-focus-range` | `value` [minimum,maximum], soundEnabled | input, change |
 | `focal-counter-stepper` | `value` 1–60, soundEnabled | change |
+| `focal-star-rating` | `value` 0–5, soundEnabled | change |
+| `focal-optical-select` | `value` clear/amber/smoke, `open`, soundEnabled | change |
+| `focal-lens-search` | `value` query, `items`, `matches`, soundEnabled | input |
 
 Each uses a named form value and responds to form reset. Set soundEnabled only after clear user intention. A component emits no external network calls.
