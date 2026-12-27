@@ -8,7 +8,7 @@
 
 ## Controls
 
-Current target: 36 original controls. The gallery currently contains 30 implemented specimens.
+Current target: 36 original controls. The gallery currently contains 33 implemented specimens.
 
 | Specimen | Actual behavior | Individual package |
 |---|---|---|
@@ -42,6 +42,9 @@ Current target: 36 original controls. The gallery currently contains 30 implemen
 | Color Filter | Actual HSL controls calculate RGB hex and contrast against white, recoloring a glass filter and real swatch. | `@brajesh31-dev/focal-color-filter` |
 | Row Indicator | Real local row selection, native mixed-state select-all, independently lit optical cells. | `@brajesh31-dev/focal-row-indicator` |
 | Proof Compare | Actual original photographic proof and filtered exposure image with draggable split and reversible swap. | `@brajesh31-dev/focal-proof-compare` |
+| Email Validator | Native local address format validation, honest validity result without sending or verifying an account. | `@brajesh31-dev/focal-email-validator` |
+| Query Prism | Local URLSearchParams percent encoding, actual query value and reset; no navigation. | `@brajesh31-dev/focal-query-prism` |
+| Command Board | Three actual local text transforms with bounded history and Undo, no system command access. | `@brajesh31-dev/focal-command-board` |
 
 ## Use as one module
 
