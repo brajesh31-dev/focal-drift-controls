@@ -25,5 +25,8 @@ All controls are ES modules with no runtime imports. The named class and custom 
 | `focal-lid-accordion` | `value` glass/frame/coating or empty, soundEnabled | change |
 | `focal-carrier-tabs` | `value` lens/mount/proof, soundEnabled | change |
 | `focal-date-index` | `value` ISO civil date, soundEnabled | change |
+| `focal-hourglass-timer` | `value` {seconds,running,complete}, `duration`, soundEnabled | change |
+| `focal-copy-press` | `value` copied text, `text`, soundEnabled | change |
+| `focal-file-intake` | `value` local metadata array, soundEnabled | change |
 
 Each uses a named form value and responds to form reset. Set soundEnabled only after clear user intention. A component emits no external network calls.
