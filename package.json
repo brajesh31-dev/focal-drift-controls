@@ -39,7 +39,10 @@
     "./focal-density-gauge": "./controls/focal-density-gauge.js",
     "./focal-color-filter": "./controls/focal-color-filter.js",
     "./focal-row-indicator": "./controls/focal-row-indicator.js",
-    "./focal-proof-compare": "./controls/focal-proof-compare.js"
+    "./focal-proof-compare": "./controls/focal-proof-compare.js",
+    "./focal-email-validator": "./controls/focal-email-validator.js",
+    "./focal-query-prism": "./controls/focal-query-prism.js",
+    "./focal-command-board": "./controls/focal-command-board.js"
   },
   "files": [
     "controls",
