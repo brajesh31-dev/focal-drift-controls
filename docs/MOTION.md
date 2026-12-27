@@ -47,6 +47,15 @@ Independent cyan and amber markers move to the actual bounds on the optical rail
 ## 15 Counter Stepper
 The actual number rolls upward or downward depending on the quantity delta, the physical counter housing focuses briefly on contact, and the final visible value is the real form value.
 
+## 16 Star Lens Rating
+Only stars whose actual selected status changed refract and lift in sequence; reducing the rating reverses their close-up movement. Native radios remain the selection mechanism.
+
+## 17 Optical Select
+The cassette flap lifts when the listbox opens and closes upon a real selection or dismissal. The optical body pushes briefly into focus and the selected coating is visible in its window.
+
+## 18 Lens Search
+The loupe follows the actual result count and passes over the changed result strip. No fake loading or network; empty result and clear restore the local state.
+
 ## Quality gates
 - No art outside the stage during motion. No layout shift caused by focus zoom.
 - Actual browser state and form submission must agree; keyboard paths get the same semantics.
