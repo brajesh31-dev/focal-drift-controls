@@ -56,6 +56,15 @@ The cassette flap lifts when the listbox opens and closes upon a real selection 
 ## 18 Lens Search
 The loupe follows the actual result count and passes over the changed result strip. No fake loading or network; empty result and clear restore the local state.
 
+## 19 Lid Accordion
+The separated glass lid opens at the actual disclosure hinge and closes when the panel is collapsed. Native button semantics, actual visible panel and focus remain stable.
+
+## 20 Carrier Tabs
+The actual selected tab moves the optical light strip to the corresponding window. The correct tabpanel is visible, arrow navigation and reverse selection track the same carrier.
+
+## 21 Date Index
+The date index wheel rotates by the real signed civil-day change, bounded for long jumps. The clear center shows the actual day; reverse changes rotate the other direction.
+
 ## Quality gates
 - No art outside the stage during motion. No layout shift caused by focus zoom.
 - Actual browser state and form submission must agree; keyboard paths get the same semantics.
