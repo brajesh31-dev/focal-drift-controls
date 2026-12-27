@@ -1,0 +1,2 @@
+# Focal Drift Controls
+Native self-contained Web Components. Start with docs/API.md and docs/MOTION.md. The gallery never substitutes illustration for native state. Use per-control named form elements. No runtime dependencies.
