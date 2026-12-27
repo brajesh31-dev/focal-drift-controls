@@ -27,7 +27,10 @@
     "./focal-counter-stepper": "./controls/focal-counter-stepper.js",
     "./focal-star-rating": "./controls/focal-star-rating.js",
     "./focal-optical-select": "./controls/focal-optical-select.js",
-    "./focal-lens-search": "./controls/focal-lens-search.js"
+    "./focal-lens-search": "./controls/focal-lens-search.js",
+    "./focal-lid-accordion": "./controls/focal-lid-accordion.js",
+    "./focal-carrier-tabs": "./controls/focal-carrier-tabs.js",
+    "./focal-date-index": "./controls/focal-date-index.js"
   },
   "files": [
     "controls",
