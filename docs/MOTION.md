@@ -20,6 +20,15 @@ The actual local selection ejects a printed pass from an original optical casset
 ## 06 Lens Progress
 Light fills the original calibrated glass guide in proportion to actual progress. The traveling caustic tracks the leading edge in both directions and local depth settles after each explicit update.
 
+## 07 Reveal Field
+The dark shutter blades uncover the optical eye only when visibility changes. Brief close-up focus recedes and the native input type changes at the same logical state; hiding restores masking without data loss.
+
+## 08 Focus State
+The original objective turns and shifts focus depth to each supplied state; distinct restrained breathing/rotation only represents active statuses, and reduced motion removes all looping.
+
+## 09 Message Reveal
+The wedge prism moves into focus and progressively lays down the actual message projection. Reverse closes along the same optical path; accessible expanded state follows the real disclosure immediately.
+
 ## Quality gates
 - No art outside the stage during motion. No layout shift caused by focus zoom.
 - Actual browser state and form submission must agree; keyboard paths get the same semantics.
