@@ -7,3 +7,5 @@ Additional original optical assets: safe-iris.webp, ticket-cassette.webp, progre
 Additional original optical assets: reveal-shutter.webp, state-objective.webp, message-prism.webp.
 
 Additional original optical assets: pulse-pad.webp, signal-emitter.webp, focus-ring.webp.
+
+Additional original optical assets: segment-prism.webp, range-cyan.webp, range-amber.webp, counter-drum.webp.
