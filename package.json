@@ -30,7 +30,10 @@
     "./focal-lens-search": "./controls/focal-lens-search.js",
     "./focal-lid-accordion": "./controls/focal-lid-accordion.js",
     "./focal-carrier-tabs": "./controls/focal-carrier-tabs.js",
-    "./focal-date-index": "./controls/focal-date-index.js"
+    "./focal-date-index": "./controls/focal-date-index.js",
+    "./focal-hourglass-timer": "./controls/focal-hourglass-timer.js",
+    "./focal-copy-press": "./controls/focal-copy-press.js",
+    "./focal-file-intake": "./controls/focal-file-intake.js"
   },
   "files": [
     "controls",
