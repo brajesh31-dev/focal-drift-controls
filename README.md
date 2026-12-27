@@ -8,7 +8,7 @@
 
 ## Controls
 
-Current target: 36 original controls. The gallery currently contains 6 implemented specimens.
+Current target: 36 original controls. The gallery currently contains 9 implemented specimens.
 
 | Specimen | Actual behavior | Individual package |
 |---|---|---|
@@ -18,6 +18,9 @@ Current target: 36 original controls. The gallery currently contains 6 implement
 | Safe Remove | Local sample removal through deliberate hold or explicit two-step confirmation and Undo. | `@brajesh31-dev/focal-safe-remove` |
 | Ticket Select | A bounded ticket quantity and cost with explicit local selection and reversible confirmation; no payment. | `@brajesh31-dev/focal-ticket-select` |
 | Lens Progress | Externally set real native progress with an illuminated glass guide and explicit demo controls. | `@brajesh31-dev/focal-lens-progress` |
+| Reveal Field | Real native masked field with optional visibility; the optical shutter opens and retracts without changing the value. | `@brajesh31-dev/focal-reveal-field` |
+| Focus State | Seven caller-supplied local statuses with independent depth, optical ring and color states; no agent execution. | `@brajesh31-dev/focal-focus-state` |
+| Message Reveal | Reveal and hide caller-provided local text through a real prism projection, with actual reversible disclosure. | `@brajesh31-dev/focal-message-reveal` |
 
 ## Use as one module
 
