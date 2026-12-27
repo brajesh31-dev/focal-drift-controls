@@ -37,5 +37,8 @@ All controls are ES modules with no runtime imports. The named class and custom 
 | `focal-email-validator` | `value` email, `valid`, soundEnabled | input, change |
 | `focal-query-prism` | `value` encoded query, `parameters` {term,mode,saved}, soundEnabled | input, change |
 | `focal-command-board` | `value` transformed text, soundEnabled | change |
+| `focal-local-chord` | `value` captured chord, `recording`, soundEnabled | change |
+| `focal-data-export` | `value` downloaded filename, `records`, `format`, `content`, soundEnabled | change |
+| `focal-final-proof` | `value` confirmed proof or null, `reviewed`, soundEnabled | change |
 
 Each uses a named form value and responds to form reset. Set soundEnabled only after clear user intention. A component emits no external network calls.
