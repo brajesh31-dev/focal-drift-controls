@@ -1,0 +1,11 @@
+# Component API
+
+All controls are ES modules with no runtime imports. The named class and custom element are independently usable.
+
+| Element | Properties | Events |
+|---|---|---|
+| `focal-refraction-switch` | `value` boolean, `visualPosition`, `opticalDepth`, `soundEnabled` | input, change |
+| `focal-focus-check` | `value` boolean, `visualPhase`, `opticalDepth`, `soundEnabled` | input, change |
+| `focal-diopter-range` | `value` 0–100, `visualPosition`, `opticalDepth`, `soundEnabled` | input, change |
+
+Each uses a named form value and responds to form reset. Set soundEnabled only after clear user intention. A component emits no external network calls.
