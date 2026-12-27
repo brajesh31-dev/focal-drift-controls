@@ -1,2 +1,43 @@
-# focal-drift-controls
-36 original single-file optical-focus UI controls with native interaction, reversible close-up choreography and zero dependencies.
+# Focal Drift Controls
+
+**Small controls. Deep focus.** An independent optical interaction library, with real form values and authored close-up choreography. Each control is distributed as one native JavaScript module. No runtime dependencies, remote assets or external scripts.
+
+[Live gallery](https://brajesh31-dev.github.io/focal-drift-controls/) · [Install](docs/INSTALL.md) · [Optical motion handbook](docs/MOTION.md) · [API](docs/API.md) · [Accessibility](docs/ACCESSIBILITY.md)
+
+![Original optical puck artwork](assets/refraction-puck.webp)
+
+## Controls
+
+Current target: 36 original controls. The gallery currently contains 3 implemented specimens.
+
+| Specimen | Actual behavior | Individual package |
+|---|---|---|
+| Refraction Switch | Native on/off, in-control camera focus and physical thumb moves both ways. | `@brajesh31-dev/focal-refraction-switch` |
+| Focus Check | Real native checked state, drawn etched mark and reversible glass focus. | `@brajesh31-dev/focal-focus-check` |
+| Diopter Range | Real native 0–100, moving glass lens and accurate index. | `@brajesh31-dev/focal-diopter-range` |
+
+## Use as one module
+
+```html
+<script type="module" src="./focal-refraction-switch.js"></script>
+<form><focal-refraction-switch name="optical-preference"></focal-refraction-switch></form>
+```
+
+Every component encapsulates its visual design in a shadow root, with true browser control semantics and actual form data. The visible optical effect is driven by the real interaction. Rest state remains compact and legible. All imagery is embedded into the single-file component and separately available as WebP for the gallery. Optional local contact noises are off by default.
+
+## Development
+
+```sh
+npm install --ignore-scripts
+npx playwright install --with-deps --only-shell chromium
+npm run check
+npm test
+npm run pack:local
+npm run verify:install
+```
+
+The browser matrix exercises 930, 390 and 320 px with normal and reduced motion. Actual controls are tested for forward and reverse behavior, keyboard/pointer input, real native form state, and page layout. Archives are installed offline and source bytes checked. Public GitHub Pages uses Actions. Versioned release assets and GitHub Packages are published only after full verification.
+
+See [architecture](docs/ARCHITECTURE.md), [motion](docs/MOTION.md), [accessibility](docs/ACCESSIBILITY.md), [security](SECURITY.md), [contributing](CONTRIBUTING.md) and [notice](NOTICE.md).
+
+MIT · Brajesh Kumar.
