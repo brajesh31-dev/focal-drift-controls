@@ -24,7 +24,10 @@
     "./focal-focus-ring": "./controls/focal-focus-ring.js",
     "./focal-segment-prism": "./controls/focal-segment-prism.js",
     "./focal-dual-focus-range": "./controls/focal-dual-focus-range.js",
-    "./focal-counter-stepper": "./controls/focal-counter-stepper.js"
+    "./focal-counter-stepper": "./controls/focal-counter-stepper.js",
+    "./focal-star-rating": "./controls/focal-star-rating.js",
+    "./focal-optical-select": "./controls/focal-optical-select.js",
+    "./focal-lens-search": "./controls/focal-lens-search.js"
   },
   "files": [
     "controls",
