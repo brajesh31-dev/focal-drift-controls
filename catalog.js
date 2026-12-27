@@ -11,5 +11,8 @@ export const ITEMS=[
  {"slug":"focal-message-reveal","title":"Message Reveal","category":"Messages","description":"Reveal and hide caller-provided local text through a real prism projection, with actual reversible disclosure.","art":"message-prism.webp","tag":"focal-message-reveal"},
  {"slug":"focal-hold-pulse","title":"Hold Pulse","category":"Actions","description":"Manual hold/release or explicit start/end, real monotonic elapsed time; no microphone or recording.","art":"pulse-pad.webp","tag":"focal-hold-pulse"},
  {"slug":"focal-signal-send","title":"Signal Send","category":"Messages","description":"Actual local draft submission, capped local message history and exact Undo; no external send.","art":"signal-emitter.webp","tag":"focal-signal-send"},
- {"slug":"focal-focus-ring","title":"Focus Ring","category":"Ranges","description":"Real bounded 270° rotary dial, drag angle and native keyboard range, focus state in actual form data.","art":"focus-ring.webp","tag":"focal-focus-ring"}
+ {"slug":"focal-focus-ring","title":"Focus Ring","category":"Ranges","description":"Real bounded 270° rotary dial, drag angle and native keyboard range, focus state in actual form data.","art":"focus-ring.webp","tag":"focal-focus-ring"},
+ {"slug":"focal-segment-prism","title":"Segment Prism","category":"Switches","description":"Three native radio choices under a translating original glass optical selector.","art":"segment-prism.webp","tag":"focal-segment-prism"},
+ {"slug":"focal-dual-focus-range","title":"Dual Focus Range","category":"Ranges","description":"Two constrained native range inputs plus direct marker dragging and real five-unit minimum gap.","art":["range-cyan.webp","range-amber.webp"],"tag":"focal-dual-focus-range"},
+ {"slug":"focal-counter-stepper","title":"Counter Stepper","category":"Fields","description":"Bounded native quantity 1–60 in a real mechanical optical drum window.","art":"counter-drum.webp","tag":"focal-counter-stepper"}
 ];
