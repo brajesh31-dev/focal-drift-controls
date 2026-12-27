@@ -74,6 +74,15 @@ Original optical stamp compresses on actual successful Clipboard API completion 
 ## 24 File Intake
 The original intake tray compresses when valid files are accepted and a real count tag appears; invalid size/count leaves the actual previous list unchanged.
 
+## 25 Slide Sort
+Each actual DOM slide changes position with a local position-delta transition, expands slightly at its destination and settles. Original order reverses actual movement and tied levels keep original order.
+
+## 26 Capacity Rack
+A local light specimen drops into its actual occupied rack position; removing a selection clears or shifts the real slots, never adds a fifth.
+
+## 27 Density Gauge
+The original upper and lower optical jaw are independent layers. The lower jaw travels to the actual row height and rebounds briefly as density changes; actual records compress and expand.
+
 ## Quality gates
 - No art outside the stage during motion. No layout shift caused by focus zoom.
 - Actual browser state and form submission must agree; keyboard paths get the same semantics.
