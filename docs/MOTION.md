@@ -38,6 +38,15 @@ The original directional optical emitter compresses and discharges a small local
 ## 12 Focus Ring
 The original knurled glass ring rotates along a bounded 270-degree arc; its physical index follows the real input and localized optical magnification during pointer or keyboard adjustment. Reversals preserve the current rendered angle.
 
+## 13 Segment Prism
+The prism itself occupies the actual selected segment and magnifies briefly as it travels. Rapid changes are interruptible and reversal follows the current position.
+
+## 14 Dual Focus Range
+Independent cyan and amber markers move to the actual bounds on the optical rail; the selected band is exact and each active marker receives its own close-up effect.
+
+## 15 Counter Stepper
+The actual number rolls upward or downward depending on the quantity delta, the physical counter housing focuses briefly on contact, and the final visible value is the real form value.
+
 ## Quality gates
 - No art outside the stage during motion. No layout shift caused by focus zoom.
 - Actual browser state and form submission must agree; keyboard paths get the same semantics.
