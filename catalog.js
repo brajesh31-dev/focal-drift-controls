@@ -20,5 +20,8 @@ export const ITEMS=[
  {"slug":"focal-lens-search","title":"Lens Search","category":"Fields","description":"Actual local substring filtering of caller-provided records, safe highlights, matching counts and clear.","art":"search-loupe.webp","tag":"focal-lens-search"},
  {"slug":"focal-lid-accordion","title":"Lid Accordion","category":"Navigation","description":"Genuine exclusive material disclosure with independent original lid and base artwork.","art":["accordion-base.webp","accordion-lid.webp"],"tag":"focal-lid-accordion"},
  {"slug":"focal-carrier-tabs","title":"Carrier Tabs","category":"Navigation","description":"Native keyboard-accessible three-tab content selector with a moving optical carrier light.","art":"tab-carrier.webp","tag":"focal-carrier-tabs"},
- {"slug":"focal-date-index","title":"Date Index","category":"Fields","description":"Actual bounded civil date selection, native date field, leap-day safe previous and next day.","art":"date-wheel.webp","tag":"focal-date-index"}
+ {"slug":"focal-date-index","title":"Date Index","category":"Fields","description":"Actual bounded civil date selection, native date field, leap-day safe previous and next day.","art":"date-wheel.webp","tag":"focal-date-index"},
+ {"slug":"focal-hourglass-timer","title":"Hourglass Timer","category":"Progress","description":"Actual monotonic countdown with configurable duration, pause, reset and completion.","art":"optical-hourglass.webp","tag":"focal-hourglass-timer"},
+ {"slug":"focal-copy-press","title":"Copy Press","category":"Actions","description":"Explicit actual clipboard copy with truthful success stamp or manual text-selection fallback.","art":"copy-press.webp","tag":"focal-copy-press"},
+ {"slug":"focal-file-intake","title":"File Intake","category":"Fields","description":"Native local file input or drop, capped metadata validation, remove and clear; no file upload.","art":"intake-tray.webp","tag":"focal-file-intake"}
 ];
