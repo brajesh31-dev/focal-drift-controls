@@ -10,6 +10,9 @@ Download the one-file JavaScript module from the live demo to use it offline. Af
 | Safe Remove | `npm i @brajesh31-dev/focal-safe-remove` |
 | Ticket Select | `npm i @brajesh31-dev/focal-ticket-select` |
 | Lens Progress | `npm i @brajesh31-dev/focal-lens-progress` |
+| Reveal Field | `npm i @brajesh31-dev/focal-reveal-field` |
+| Focus State | `npm i @brajesh31-dev/focal-focus-state` |
+| Message Reveal | `npm i @brajesh31-dev/focal-message-reveal` |
 | Whole library | `npm i @brajesh31-dev/focal-drift-controls` |
 
 Configure `@brajesh31-dev:registry=https://npm.pkg.github.com` and authenticate using your own permitted GitHub package access. These commands are prepared before release; package availability is verified by the release workflow. No npmjs.com staging is performed.
