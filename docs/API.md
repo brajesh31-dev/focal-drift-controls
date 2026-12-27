@@ -7,5 +7,8 @@ All controls are ES modules with no runtime imports. The named class and custom 
 | `focal-refraction-switch` | `value` boolean, `visualPosition`, `opticalDepth`, `soundEnabled` | input, change |
 | `focal-focus-check` | `value` boolean, `visualPhase`, `opticalDepth`, `soundEnabled` | input, change |
 | `focal-diopter-range` | `value` 0–100, `visualPosition`, `opticalDepth`, `soundEnabled` | input, change |
+| `focal-safe-remove` | `value` boolean, `progress`, soundEnabled | change |
+| `focal-ticket-select` | `value` quantity/total or null, `quantity` 1–8, soundEnabled | input, change |
+| `focal-lens-progress` | `value` 0–100, `visualProgress`, `opticalDepth`, soundEnabled | input, change |
 
 Each uses a named form value and responds to form reset. Set soundEnabled only after clear user intention. A component emits no external network calls.
