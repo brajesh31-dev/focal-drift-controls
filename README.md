@@ -8,7 +8,7 @@
 
 ## Controls
 
-Current target: 36 original controls. The gallery currently contains 21 implemented specimens.
+Current target: 36 original controls. The gallery currently contains 24 implemented specimens.
 
 | Specimen | Actual behavior | Individual package |
 |---|---|---|
@@ -33,6 +33,9 @@ Current target: 36 original controls. The gallery currently contains 21 implemen
 | Lid Accordion | Genuine exclusive material disclosure with independent original lid and base artwork. | `@brajesh31-dev/focal-lid-accordion` |
 | Carrier Tabs | Native keyboard-accessible three-tab content selector with a moving optical carrier light. | `@brajesh31-dev/focal-carrier-tabs` |
 | Date Index | Actual bounded civil date selection, native date field, leap-day safe previous and next day. | `@brajesh31-dev/focal-date-index` |
+| Hourglass Timer | Actual monotonic countdown with configurable duration, pause, reset and completion. | `@brajesh31-dev/focal-hourglass-timer` |
+| Copy Press | Explicit actual clipboard copy with truthful success stamp or manual text-selection fallback. | `@brajesh31-dev/focal-copy-press` |
+| File Intake | Native local file input or drop, capped metadata validation, remove and clear; no file upload. | `@brajesh31-dev/focal-file-intake` |
 
 ## Use as one module
 
