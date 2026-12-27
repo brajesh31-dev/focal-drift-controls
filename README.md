@@ -8,7 +8,7 @@
 
 ## Controls
 
-Current target: 36 original controls. The gallery currently contains 24 implemented specimens.
+Current target: 36 original controls. The gallery currently contains 27 implemented specimens.
 
 | Specimen | Actual behavior | Individual package |
 |---|---|---|
@@ -36,6 +36,9 @@ Current target: 36 original controls. The gallery currently contains 24 implemen
 | Hourglass Timer | Actual monotonic countdown with configurable duration, pause, reset and completion. | `@brajesh31-dev/focal-hourglass-timer` |
 | Copy Press | Explicit actual clipboard copy with truthful success stamp or manual text-selection fallback. | `@brajesh31-dev/focal-copy-press` |
 | File Intake | Native local file input or drop, capped metadata validation, remove and clear; no file upload. | `@brajesh31-dev/focal-file-intake` |
+| Slide Sort | Actual stable local sorting of four optical specimens, preserving tied record order. | `@brajesh31-dev/focal-slide-sort` |
+| Capacity Rack | Six native checkbox choices occupy four actual optical rack slots; capacity respected. | `@brajesh31-dev/focal-capacity-rack` |
+| Density Gauge | Three native density options alter real CSS row heights; independent physical caliper jaw moves. | `@brajesh31-dev/focal-density-gauge` |
 
 ## Use as one module
 
