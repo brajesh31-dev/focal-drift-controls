@@ -9,3 +9,5 @@ Additional original optical assets: reveal-shutter.webp, state-objective.webp, m
 Additional original optical assets: pulse-pad.webp, signal-emitter.webp, focus-ring.webp.
 
 Additional original optical assets: segment-prism.webp, range-cyan.webp, range-amber.webp, counter-drum.webp.
+
+Additional original optical assets: rating-star.webp, select-hinge.webp, search-loupe.webp.
