@@ -42,7 +42,10 @@
     "./focal-proof-compare": "./controls/focal-proof-compare.js",
     "./focal-email-validator": "./controls/focal-email-validator.js",
     "./focal-query-prism": "./controls/focal-query-prism.js",
-    "./focal-command-board": "./controls/focal-command-board.js"
+    "./focal-command-board": "./controls/focal-command-board.js",
+    "./focal-local-chord": "./controls/focal-local-chord.js",
+    "./focal-data-export": "./controls/focal-data-export.js",
+    "./focal-final-proof": "./controls/focal-final-proof.js"
   },
   "files": [
     "controls",
