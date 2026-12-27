@@ -8,7 +8,7 @@
 
 ## Controls
 
-Current target: 36 original controls. The gallery currently contains 12 implemented specimens.
+Current target: 36 original controls. The gallery currently contains 15 implemented specimens.
 
 | Specimen | Actual behavior | Individual package |
 |---|---|---|
@@ -24,6 +24,9 @@ Current target: 36 original controls. The gallery currently contains 12 implemen
 | Hold Pulse | Manual hold/release or explicit start/end, real monotonic elapsed time; no microphone or recording. | `@brajesh31-dev/focal-hold-pulse` |
 | Signal Send | Actual local draft submission, capped local message history and exact Undo; no external send. | `@brajesh31-dev/focal-signal-send` |
 | Focus Ring | Real bounded 270° rotary dial, drag angle and native keyboard range, focus state in actual form data. | `@brajesh31-dev/focal-focus-ring` |
+| Segment Prism | Three native radio choices under a translating original glass optical selector. | `@brajesh31-dev/focal-segment-prism` |
+| Dual Focus Range | Two constrained native range inputs plus direct marker dragging and real five-unit minimum gap. | `@brajesh31-dev/focal-dual-focus-range` |
+| Counter Stepper | Bounded native quantity 1–60 in a real mechanical optical drum window. | `@brajesh31-dev/focal-counter-stepper` |
 
 ## Use as one module
 
