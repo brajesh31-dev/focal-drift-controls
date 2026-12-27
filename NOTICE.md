@@ -5,3 +5,5 @@ Focal Drift Controls is independently designed and implemented. Original optical
 Additional original optical assets: safe-iris.webp, ticket-cassette.webp, progress-guide.webp.
 
 Additional original optical assets: reveal-shutter.webp, state-objective.webp, message-prism.webp.
+
+Additional original optical assets: pulse-pad.webp, signal-emitter.webp, focus-ring.webp.
