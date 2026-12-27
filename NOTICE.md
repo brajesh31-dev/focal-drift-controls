@@ -13,3 +13,5 @@ Additional original optical assets: segment-prism.webp, range-cyan.webp, range-a
 Additional original optical assets: rating-star.webp, select-hinge.webp, search-loupe.webp.
 
 Additional original optical assets: accordion-base.webp, accordion-lid.webp, tab-carrier.webp, date-wheel.webp.
+
+Additional original optical assets: optical-hourglass.webp, copy-press.webp, intake-tray.webp.
