@@ -17,5 +17,8 @@ export const ITEMS=[
  {"slug":"focal-counter-stepper","title":"Counter Stepper","category":"Fields","description":"Bounded native quantity 1–60 in a real mechanical optical drum window.","art":"counter-drum.webp","tag":"focal-counter-stepper"},
  {"slug":"focal-star-rating","title":"Star Lens Rating","category":"Switches","description":"Five native rating choices with cumulative cut-glass star illumination and actual Clear.","art":"rating-star.webp","tag":"focal-star-rating"},
  {"slug":"focal-optical-select","title":"Optical Select","category":"Fields","description":"Three genuine local coating choices with an accessible listbox and reversible hinged glass flap.","art":"select-hinge.webp","tag":"focal-optical-select","version":2},
- {"slug":"focal-lens-search","title":"Lens Search","category":"Fields","description":"Actual local substring filtering of caller-provided records, safe highlights, matching counts and clear.","art":"search-loupe.webp","tag":"focal-lens-search"}
+ {"slug":"focal-lens-search","title":"Lens Search","category":"Fields","description":"Actual local substring filtering of caller-provided records, safe highlights, matching counts and clear.","art":"search-loupe.webp","tag":"focal-lens-search"},
+ {"slug":"focal-lid-accordion","title":"Lid Accordion","category":"Navigation","description":"Genuine exclusive material disclosure with independent original lid and base artwork.","art":["accordion-base.webp","accordion-lid.webp"],"tag":"focal-lid-accordion"},
+ {"slug":"focal-carrier-tabs","title":"Carrier Tabs","category":"Navigation","description":"Native keyboard-accessible three-tab content selector with a moving optical carrier light.","art":"tab-carrier.webp","tag":"focal-carrier-tabs"},
+ {"slug":"focal-date-index","title":"Date Index","category":"Fields","description":"Actual bounded civil date selection, native date field, leap-day safe previous and next day.","art":"date-wheel.webp","tag":"focal-date-index"}
 ];
