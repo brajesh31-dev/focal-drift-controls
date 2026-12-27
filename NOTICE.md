@@ -17,3 +17,5 @@ Additional original optical assets: accordion-base.webp, accordion-lid.webp, tab
 Additional original optical assets: optical-hourglass.webp, copy-press.webp, intake-tray.webp.
 
 Additional original optical assets: sort-slide.webp, capacity-rack.webp, density-upper.webp, density-jaw.webp.
+
+Additional original optical assets: color-filter.webp, row-indicator.webp, prism-proof.webp.
