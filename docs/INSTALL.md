@@ -16,6 +16,9 @@ Download the one-file JavaScript module from the live demo to use it offline. Af
 | Hold Pulse | `npm i @brajesh31-dev/focal-hold-pulse` |
 | Signal Send | `npm i @brajesh31-dev/focal-signal-send` |
 | Focus Ring | `npm i @brajesh31-dev/focal-focus-ring` |
+| Segment Prism | `npm i @brajesh31-dev/focal-segment-prism` |
+| Dual Focus Range | `npm i @brajesh31-dev/focal-dual-focus-range` |
+| Counter Stepper | `npm i @brajesh31-dev/focal-counter-stepper` |
 | Whole library | `npm i @brajesh31-dev/focal-drift-controls` |
 
 Configure `@brajesh31-dev:registry=https://npm.pkg.github.com` and authenticate using your own permitted GitHub package access. These commands are prepared before release; package availability is verified by the release workflow. No npmjs.com staging is performed.
