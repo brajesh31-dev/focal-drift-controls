@@ -15,3 +15,5 @@ Additional original optical assets: rating-star.webp, select-hinge.webp, search-
 Additional original optical assets: accordion-base.webp, accordion-lid.webp, tab-carrier.webp, date-wheel.webp.
 
 Additional original optical assets: optical-hourglass.webp, copy-press.webp, intake-tray.webp.
+
+Additional original optical assets: sort-slide.webp, capacity-rack.webp, density-upper.webp, density-jaw.webp.
