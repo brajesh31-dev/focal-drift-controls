@@ -8,7 +8,7 @@
 
 ## Controls
 
-Current target: 36 original controls. The gallery currently contains 33 implemented specimens.
+The complete gallery contains 36 original controls and 39 original WebP artwork parts.
 
 | Specimen | Actual behavior | Individual package |
 |---|---|---|
@@ -45,6 +45,9 @@ Current target: 36 original controls. The gallery currently contains 33 implemen
 | Email Validator | Native local address format validation, honest validity result without sending or verifying an account. | `@brajesh31-dev/focal-email-validator` |
 | Query Prism | Local URLSearchParams percent encoding, actual query value and reset; no navigation. | `@brajesh31-dev/focal-query-prism` |
 | Command Board | Three actual local text transforms with bounded history and Undo, no system command access. | `@brajesh31-dev/focal-command-board` |
+| Local Chord | Explicitly focused local shortcut recording, escape/cancel and clear; no global key capture or commands. | `@brajesh31-dev/focal-local-chord` |
+| Data Export | Actual explicit local JSON/CSV file download with exact serialization and safe text-cell escaping. | `@brajesh31-dev/focal-data-export` |
+| Final Proof | Validated real local proof draft, review snapshot, explicit confirmation and exact reversible Undo. | `@brajesh31-dev/focal-final-proof` |
 
 ## Use as one module
 
@@ -66,7 +69,7 @@ npm run pack:local
 npm run verify:install
 ```
 
-The browser matrix exercises 930, 390 and 320 px with normal and reduced motion. Actual controls are tested for forward and reverse behavior, keyboard/pointer input, real native form state, and page layout. Archives are installed offline and source bytes checked. Public GitHub Pages uses Actions. Versioned release assets and GitHub Packages are published only after full verification.
+The browser matrix exercises 930, 390 and 320 px with normal and reduced motion. Actual controls are tested for forward and reverse behavior, keyboard/pointer input, real native form state, and page layout. Archives are installed offline and source bytes checked. Public GitHub Pages uses Actions. Versioned release assets and GitHub Packages are published only after the complete verification workflow succeeds. No npmjs.com staging or publication.
 
 See [architecture](docs/ARCHITECTURE.md), [motion](docs/MOTION.md), [accessibility](docs/ACCESSIBILITY.md), [security](SECURITY.md), [contributing](CONTRIBUTING.md) and [notice](NOTICE.md).
 
