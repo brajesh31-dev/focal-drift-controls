@@ -8,7 +8,7 @@
 
 ## Controls
 
-Current target: 36 original controls. The gallery currently contains 27 implemented specimens.
+Current target: 36 original controls. The gallery currently contains 30 implemented specimens.
 
 | Specimen | Actual behavior | Individual package |
 |---|---|---|
@@ -39,6 +39,9 @@ Current target: 36 original controls. The gallery currently contains 27 implemen
 | Slide Sort | Actual stable local sorting of four optical specimens, preserving tied record order. | `@brajesh31-dev/focal-slide-sort` |
 | Capacity Rack | Six native checkbox choices occupy four actual optical rack slots; capacity respected. | `@brajesh31-dev/focal-capacity-rack` |
 | Density Gauge | Three native density options alter real CSS row heights; independent physical caliper jaw moves. | `@brajesh31-dev/focal-density-gauge` |
+| Color Filter | Actual HSL controls calculate RGB hex and contrast against white, recoloring a glass filter and real swatch. | `@brajesh31-dev/focal-color-filter` |
+| Row Indicator | Real local row selection, native mixed-state select-all, independently lit optical cells. | `@brajesh31-dev/focal-row-indicator` |
+| Proof Compare | Actual original photographic proof and filtered exposure image with draggable split and reversible swap. | `@brajesh31-dev/focal-proof-compare` |
 
 ## Use as one module
 
