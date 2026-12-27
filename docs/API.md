@@ -22,5 +22,8 @@ All controls are ES modules with no runtime imports. The named class and custom 
 | `focal-star-rating` | `value` 0–5, soundEnabled | change |
 | `focal-optical-select` | `value` clear/amber/smoke, `open`, soundEnabled | change |
 | `focal-lens-search` | `value` query, `items`, `matches`, soundEnabled | input |
+| `focal-lid-accordion` | `value` glass/frame/coating or empty, soundEnabled | change |
+| `focal-carrier-tabs` | `value` lens/mount/proof, soundEnabled | change |
+| `focal-date-index` | `value` ISO civil date, soundEnabled | change |
 
 Each uses a named form value and responds to form reset. Set soundEnabled only after clear user intention. A component emits no external network calls.
